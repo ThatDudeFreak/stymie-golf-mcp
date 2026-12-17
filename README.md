@@ -2,6 +2,8 @@
 
 [![Stymie Golf MCP connector](https://glama.ai/mcp/connectors/io.github.ThatDudeFreak/stymie-golf/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.ThatDudeFreak/stymie-golf)
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-thatdudefreak-stymie-golf-mcp-9b86c346/badge.svg)](https://www.tensorblock.co/mcp/servers/github-thatdudefreak-stymie-golf-mcp-9b86c346)
+
 Free, keyless, read-only **Model Context Protocol (MCP)** server for [Stymie Golf (`stymie.golf`)](https://stymie.golf) — giving ChatGPT, Claude, Cursor, Windsurf, and custom AI agents structured access to **26,000+ golf courses across 10 countries**, official USGA/WHS scorecards and slope/course ratings, **5,400+ golf club logos**, golf equipment specs (balls, drivers, putters, rangefinders, launch monitors), verified deals, and multi-course golf trip planning.
 
 - **Remote Streamable HTTP Endpoint (No API Key Required):** `https://mcp-production-680d.up.railway.app/mcp`
