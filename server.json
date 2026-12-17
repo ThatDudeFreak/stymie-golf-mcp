@@ -1,0 +1,25 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.ThatDudeFreak/stymie-golf",
+  "title": "Stymie Golf",
+  "description": "Free read-only golf course directory (26,000+ courses across 10 countries), USGA scorecards, club logos, equipment specs, deals, and golf-trip planning for AI agents.",
+  "version": "2.1.7",
+  "websiteUrl": "https://stymie.golf/mcp",
+  "repository": {
+    "url": "https://github.com/ThatDudeFreak/stymie-golf-mcp",
+    "source": "github"
+  },
+  "icons": [
+    {
+      "src": "https://stymie.golf/icon-512.png",
+      "mimeType": "image/png",
+      "sizes": ["512x512"]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp-production-680d.up.railway.app/mcp"
+    }
+  ]
+}
